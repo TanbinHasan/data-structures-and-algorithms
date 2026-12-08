@@ -1,0 +1,7 @@
+# Track only sources and docs; ignore compiled binaries, scratch I/O, editor files
+*
+!*/
+!*.cpp
+!*.md
+!.gitignore
+!.gitattributes
